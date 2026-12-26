@@ -1,5 +1,5 @@
 // One Detail That Lies — submission for u-jackxyz72-one-image-prompt-that-always-works-5bffd438.
-// A reusable prompt built around one deliberately wrong detail.
+// A reusable prompt anchored by one deliberately incongruous detail.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
